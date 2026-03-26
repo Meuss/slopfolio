@@ -3,9 +3,11 @@
   import Services from '$lib/components/Services.svelte';
   import Projects from '$lib/components/Projects.svelte';
   import About from '$lib/components/About.svelte';
+  import Contact from '$lib/components/Contact.svelte';
 </script>
 
 <Hero />
 <Services />
 <Projects />
 <About />
+<Contact />
