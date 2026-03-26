@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projets",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "hero": {
+    "name": "Thomas Miller",
+    "taglines": [
+      "Développeur web freelance",
+      "Je fais {des sites web}",
+      "Je développe {des applications}",
+      "Je gère le {frontend}",
+      "Je gère le {backend}",
+      "Je fais du {e-commerce}",
+      "Je suis {un passionné}",
+      "{Je suis celui qu'il vous faut}"
+    ],
+    "description": "Développeur web passionné basé en Suisse, prêt à concrétiser vos projets numériques. Sites web, applications et solutions e-commerce performantes — votre succès, ma priorité.",
+    "cta": "Discutons de votre projet"
+  },
+  "services": {
+    "title": "Services",
+    "items": [
+      { "title": "Sites web", "description": "Création de sites web modernes, rapides et optimisés pour tous les appareils." },
+      { "title": "Applications", "description": "Développement d'applications web sur mesure adaptées à vos besoins spécifiques." },
+      { "title": "E-commerce", "description": "Solutions e-commerce complètes pour vendre en ligne efficacement." },
+      { "title": "Frontend", "description": "Interfaces utilisateur réactives, accessibles et soignées dans les moindres détails." },
+      { "title": "Backend", "description": "APIs et architectures serveur robustes pour des applications fiables." },
+      { "title": "SEO", "description": "Optimisation pour les moteurs de recherche afin de maximiser votre visibilité." }
+    ]
+  },
+  "projects": {
+    "title": "Projets",
+    "description_placeholder": "Description à venir",
+    "with": "avec",
+    "personal": "Projet personnel",
+    "visit": "Visiter"
+  },
+  "about": {
+    "title": "À propos",
+    "text": "Développeur web passionné basé en Suisse, je mets mon expertise au service de vos projets numériques. Que ce soit pour un site vitrine, une application web ou une solution e-commerce, je m'engage à livrer un travail de qualité, avec une attention particulière aux détails et aux performances. Chaque projet est une opportunité de créer quelque chose d'unique ensemble.",
+    "stats": { "projects": "projets réalisés", "experience": "années d'expérience", "location": "Suisse" }
+  },
+  "contact": {
+    "title": "Contact",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "send": "Envoyer",
+    "sending": "Envoi en cours...",
+    "success": "Message envoyé ! Je vous répondrai rapidement.",
+    "error": "Une erreur est survenue. Veuillez réessayer.",
+    "or": "Ou envoyez-moi un email directement",
+    "based_in": "Basé en Suisse"
+  },
+  "footer": {
+    "rights": "Tous droits réservés",
+    "back_to_top": "Retour en haut"
+  }
+}

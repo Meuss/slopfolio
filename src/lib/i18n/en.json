@@ -1,0 +1,62 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "name": "Thomas Miller",
+    "taglines": [
+      "Freelance web developer",
+      "I build {websites}",
+      "I develop {applications}",
+      "I handle the {frontend}",
+      "I handle the {backend}",
+      "I do {e-commerce}",
+      "I am {passionate}",
+      "{I'm the one you need}"
+    ],
+    "description": "Passionate web developer based in Switzerland, ready to bring your digital projects to life. Websites, applications, and high-performance e-commerce solutions — your success is my priority.",
+    "cta": "Let's discuss your project"
+  },
+  "services": {
+    "title": "Services",
+    "items": [
+      { "title": "Websites", "description": "Modern, fast websites optimized for all devices." },
+      { "title": "Applications", "description": "Custom web applications tailored to your specific needs." },
+      { "title": "E-commerce", "description": "Complete e-commerce solutions to sell online effectively." },
+      { "title": "Frontend", "description": "Responsive, accessible user interfaces with meticulous attention to detail." },
+      { "title": "Backend", "description": "Robust APIs and server architectures for reliable applications." },
+      { "title": "SEO", "description": "Search engine optimization to maximize your visibility." }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "description_placeholder": "Description coming soon",
+    "with": "with",
+    "personal": "Personal project",
+    "visit": "Visit"
+  },
+  "about": {
+    "title": "About",
+    "text": "I'm a passionate web developer based in Switzerland, putting my expertise at the service of your digital projects. Whether it's a showcase website, a web application, or an e-commerce solution, I'm committed to delivering quality work with particular attention to detail and performance. Every project is an opportunity to create something unique together.",
+    "stats": { "projects": "projects completed", "experience": "years of experience", "location": "Switzerland" }
+  },
+  "contact": {
+    "title": "Contact",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "success": "Message sent! I'll get back to you shortly.",
+    "error": "Something went wrong. Please try again.",
+    "or": "Or send me an email directly",
+    "based_in": "Based in Switzerland"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "back_to_top": "Back to top"
+  }
+}
