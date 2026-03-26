@@ -778,32 +778,28 @@
 
     // ---- Event listeners ----
 
-    function onMouseDown(e: MouseEvent) {
-      const posX = scaleByPixelRatio(e.offsetX);
-      const posY = scaleByPixelRatio(e.offsetY);
-      updatePointerDownData(pointers[0], -1, posX, posY);
-    }
-
     function onMouseMove(e: MouseEvent) {
       const pointer = pointers[0];
-      if (!pointer.down) return;
-      const posX = scaleByPixelRatio(e.offsetX);
-      const posY = scaleByPixelRatio(e.offsetY);
+      const posX = scaleByPixelRatio(e.clientX);
+      const posY = scaleByPixelRatio(e.clientY);
+      if (!pointer.down) {
+        pointer.down = true;
+        pointer.color = getRandomSplatColor();
+        pointer.texcoordX = posX / canvas.width;
+        pointer.texcoordY = 1.0 - posY / canvas.height;
+        pointer.prevTexcoordX = pointer.texcoordX;
+        pointer.prevTexcoordY = pointer.texcoordY;
+      }
       updatePointerMoveData(pointer, posX, posY);
     }
 
-    function onMouseUp() {
-      updatePointerUpData(pointers[0]);
-    }
-
     function onTouchStart(e: TouchEvent) {
-      e.preventDefault();
       const touches = e.targetTouches;
       while (touches.length >= pointers.length)
         pointers.push(createPointer());
       for (let i = 0; i < touches.length; i++) {
-        const posX = scaleByPixelRatio(touches[i].pageX);
-        const posY = scaleByPixelRatio(touches[i].pageY);
+        const posX = scaleByPixelRatio(touches[i].clientX);
+        const posY = scaleByPixelRatio(touches[i].clientY);
         updatePointerDownData(pointers[i + 1], touches[i].identifier, posX, posY);
       }
     }
@@ -814,8 +810,8 @@
       for (let i = 0; i < touches.length; i++) {
         const pointer = pointers[i + 1];
         if (!pointer || !pointer.down) continue;
-        const posX = scaleByPixelRatio(touches[i].pageX);
-        const posY = scaleByPixelRatio(touches[i].pageY);
+        const posX = scaleByPixelRatio(touches[i].clientX);
+        const posY = scaleByPixelRatio(touches[i].clientY);
         updatePointerMoveData(pointer, posX, posY);
       }
     }
@@ -828,11 +824,9 @@
       }
     }
 
-    canvas.addEventListener('mousedown', onMouseDown);
-    canvas.addEventListener('mousemove', onMouseMove);
-    window.addEventListener('mouseup', onMouseUp);
-    canvas.addEventListener('touchstart', onTouchStart, { passive: false });
-    canvas.addEventListener('touchmove', onTouchMove, { passive: false });
+    window.addEventListener('mousemove', onMouseMove);
+    window.addEventListener('touchstart', onTouchStart);
+    window.addEventListener('touchmove', onTouchMove);
     window.addEventListener('touchend', onTouchEnd);
 
     // ---- Simulation step ----
@@ -971,11 +965,9 @@
     cleanupFn = () => {
       cancelAnimationFrame(animationId);
       document.removeEventListener('visibilitychange', onVisibilityChange);
-      canvas.removeEventListener('mousedown', onMouseDown);
-      canvas.removeEventListener('mousemove', onMouseMove);
-      window.removeEventListener('mouseup', onMouseUp);
-      canvas.removeEventListener('touchstart', onTouchStart);
-      canvas.removeEventListener('touchmove', onTouchMove);
+      window.removeEventListener('mousemove', onMouseMove);
+      window.removeEventListener('touchstart', onTouchStart);
+      window.removeEventListener('touchmove', onTouchMove);
       window.removeEventListener('touchend', onTouchEnd);
 
       // Clean up WebGL resources
@@ -994,5 +986,5 @@
 <canvas
   bind:this={canvas}
   class="fixed inset-0 w-full h-full"
-  style="z-index: -10; pointer-events: auto;"
+  style="z-index: -10; pointer-events: none;"
 ></canvas>

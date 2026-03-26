@@ -14,11 +14,13 @@
       "I handle the {frontend}",
       "I handle the {backend}",
       "I do {e-commerce}",
+      "I integrate {AI}",
       "I am {passionate}",
       "{I'm the one you need}"
     ],
-    "description": "Passionate web developer based in Switzerland, ready to bring your digital projects to life. Websites, applications, and high-performance e-commerce solutions — your success is my priority.",
-    "cta": "Let's discuss your project"
+    "description": "Passionate web developer based in Switzerland, ready to bring your digital projects to life. Websites, applications, e-commerce, and AI integration — your success is my priority.",
+    "cta": "Let's discuss your project",
+    "currently_at": "Currently working at"
   },
   "services": {
     "title": "Services",

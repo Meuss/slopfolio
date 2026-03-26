@@ -14,11 +14,13 @@
       "Je gère le {frontend}",
       "Je gère le {backend}",
       "Je fais du {e-commerce}",
+      "J'intègre {l'IA}",
       "Je suis {un passionné}",
       "{Je suis celui qu'il vous faut}"
     ],
-    "description": "Développeur web passionné basé en Suisse, prêt à concrétiser vos projets numériques. Sites web, applications et solutions e-commerce performantes — votre succès, ma priorité.",
-    "cta": "Discutons de votre projet"
+    "description": "Développeur web passionné de Suisse romande. Sites web, applications, ecommerce et intégration&nbsp;IA — votre succès, ma priorité.",
+    "cta": "Discutons de votre projet",
+    "currently_at": "Actuellement chez"
   },
   "services": {
     "title": "Services",

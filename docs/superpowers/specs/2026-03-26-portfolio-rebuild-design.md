@@ -102,32 +102,54 @@ Full-screen fixed canvas behind all content (z-index: -10, pointer-events: none)
 
 - Section title: "Projets"
 - Grid layout: 3 columns desktop, 2 tablet, 1 mobile
-- 16 project cards, all structured identically:
+- **Context note:** Most projects were completed while working with **macmac** or **Marvelous Digital** agencies. Contribution level varies -- some were fully built by Thomas, others he contributed to. Each card should indicate the agency context and role level.
+- Project cards, all structured identically:
   - Project name (heading)
   - Client URL
+  - Agency context ("avec macmac" / "avec Marvelous Digital" / "Projet personnel")
+  - Role indicator (e.g., "Developpement complet", "Contribution", "Projet personnel")
   - Brief description (placeholder for now: "Description a venir")
-  - Year
   - Hover effect: subtle scale + orange border glow
   - Click: opens client URL in new tab
 - Card style: dark gray background, rounded corners
+- **Ordering:** newest first (Melocoton at top)
 
 **Projects list:**
-1. Retour -- info-retour.ch
-2. Metzgerei Aeberhard -- metzgerei-aeberhard.ch
-3. Familizy -- familizy.ch
-4. macmac -- macmac.ch
-5. niche -- niche.cc
-6. Sennlab -- sennlab.ch
-7. Isler & Pedrazzini -- islerpedrazzini.ch
-8. Hertigfleurs -- hertigfleurs.ch
-9. Adler Murten -- adler-murten.ch
-10. tks architekten -- tksarchitekten.ch
-11. cci-cotting -- cci-cotting.ch
-12. Bimbosan -- bimbosan.ch
-13. The Singlemalt Shop -- singlemalt-shop.ch
-14. Le Cric -- cricprint.ch
-15. Kaserei Murten -- kaeserei-murten.ch
-16. AAS Architecture -- aas-architecture.ch
+
+*Freelance / Personal:*
+1. Melocoton -- melocoton-club.ch (featured/latest)
+2. Retour -- info-retour.ch
+3. Swiss Cantons Quiz -- swiss-cantons-quiz.netlify.app (personal project)
+4. Gruyere Padel -- gruyerepadel.ch
+
+*With Marvelous Digital:*
+5. Bains de Lavey -- bains-lavey.ch
+6. Marvelous Digital -- marvelous.digital
+7. J30x Demarche -- j30x.demarche.ch
+8. Opera de Lausanne -- opera-lausanne.ch
+9. Verbier Festival -- verbierfestival.com
+10. Lausanne Tourisme -- lausanne-tourisme.ch
+11. SPIE -- spie.ch
+12. Ardentis -- ardentis.ch
+
+*With macmac:*
+13. Metzgerei Aeberhard -- metzgerei-aeberhard.ch
+14. Dietschweiler Stiftung -- dietschweiler-stiftung.ch
+15. Camping Muntelier -- camping-muntelier.ch
+16. Familizy -- familizy.ch
+17. macmac -- macmac.ch
+18. niche -- niche.cc
+19. Sennlab -- sennlab.ch
+20. Isler & Pedrazzini -- islerpedrazzini.ch
+21. Hertigfleurs -- hertigfleurs.ch
+22. Adler Murten -- adler-murten.ch
+23. tks architekten -- tksarchitekten.ch
+24. cci-cotting -- cci-cotting.ch
+25. Bimbosan -- bimbosan.ch
+26. The Singlemalt Shop -- singlemalt-shop.ch
+27. Le Cric -- cricprint.ch
+28. Kaserei Murten -- kaeserei-murten.ch
+29. AAS Architecture -- aas-architecture.ch
 
 ### 5. About Section
 
@@ -135,7 +157,7 @@ Full-screen fixed canvas behind all content (z-index: -10, pointer-events: none)
 - Two-column layout on desktop: text left, optional photo/visual right
 - Content: who Thomas is, years of experience, Swiss-based, passion for web development, what makes him different (personal attention, quality, reliability)
 - Tone: professional but warm, first-person
-- Stats row: "X+ projets realises", "X+ annees d'experience", "Suisse" with flag icon
+- Stats row: "25+ projets realises", "7+ annees d'experience", "Suisse" with flag icon
 - Scroll-reveal animation
 
 ### 6. Contact Section

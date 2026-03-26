@@ -24,16 +24,16 @@
       if (match) {
         const [, before, highlighted, after] = match;
         timeline
-          .to(el, { duration: 0.6, text: before, ease: 'none' }, '+=2')
-          .to(orangeEl, { duration: 0.6, text: highlighted, ease: 'none' }, '<')
+          .to(el, { duration: 0.6, text: { value: before, preserveSpaces: true }, ease: 'none' }, '+=2')
+          .to(orangeEl, { duration: 0.6, text: { value: highlighted, preserveSpaces: true }, ease: 'none' }, '<')
           .set({}, {}, '+=2');
         if (after) {
-          timeline.to(el, { duration: 0.3, text: before + after, ease: 'none' }, '<+=0.6');
+          timeline.to(el, { duration: 0.3, text: { value: before + after, preserveSpaces: true }, ease: 'none' }, '<+=0.6');
         }
       } else {
         timeline
-          .to(orangeEl, { duration: 0.1, text: '', ease: 'none' })
-          .to(el, { duration: 0.8, text: phrase, ease: 'none' }, '<')
+          .to(orangeEl, { duration: 0.1, text: { value: '', preserveSpaces: true }, ease: 'none' })
+          .to(el, { duration: 0.8, text: { value: phrase, preserveSpaces: true }, ease: 'none' }, '<')
           .set({}, {}, '+=2');
       }
     }
@@ -44,6 +44,6 @@
   });
 </script>
 
-<span class="inline">
+<span class="inline whitespace-pre">
   <span bind:this={el}></span><span bind:this={orangeEl} class="text-torange"></span>
 </span>
