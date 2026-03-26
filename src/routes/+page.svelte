@@ -6,6 +6,10 @@
   import Contact from '$lib/components/Contact.svelte';
 </script>
 
+<svelte:head>
+  <title>Thomas Miller | Développeur web freelance</title>
+</svelte:head>
+
 <Hero />
 <Services />
 <Projects />
